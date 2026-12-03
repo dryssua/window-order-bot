@@ -1,0 +1,217 @@
+{
+  "model": "qwen2.5:3b",
+  "files": [
+    "cases.jsonl"
+  ],
+  "summary": {
+    "cases": 10,
+    "exact": 7,
+    "errors": 0,
+    "silent_errors": 0,
+    "avg_seconds": 2.6
+  },
+  "field_counts": {
+    "product_type:ok": 10,
+    "width_mm:ok": 10,
+    "height_mm:ok": 10,
+    "sashes:ok": 10,
+    "opening:wrong": 2,
+    "color:ok": 10,
+    "quantity:ok": 10,
+    "delivery_address:ok": 9,
+    "delivery_date:ok": 10,
+    "opening:ok": 8,
+    "delivery_address:wrong": 1
+  },
+  "results": [
+    {
+      "text": "Нужно 2 окна 1200 на 1000, двустворчатые, поворотно-откидные, белые. Привезти в Могилёв в пятницу",
+      "exact": false,
+      "error": null,
+      "seconds": 4.2,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:wrong": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [
+        "позиция 1, opening: ожидали 'tilt_turn', получили 'turn' (wrong)"
+      ],
+      "silent": 0
+    },
+    {
+      "text": "Здравствуйте, хочу одно окно 120х100 см, глухое, цвет антрацит",
+      "exact": true,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "окно метр двадцать на метр сорок, одностворчатое, поворотное",
+      "exact": true,
+      "error": null,
+      "seconds": 2.0,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Балконная дверь 700 на 2100, белая, 1 шт",
+      "exact": true,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Два окна: первое 1000x1000 глухое, второе 1500x1400 с двумя створками поворотное. Цвет золотой дуб. Адрес: ул. Ленина 10, Бобруйск",
+      "exact": false,
+      "error": null,
+      "seconds": 4.8,
+      "counts": {
+        "product_type:ok": 2,
+        "width_mm:ok": 2,
+        "height_mm:ok": 2,
+        "sashes:ok": 2,
+        "opening:ok": 2,
+        "color:ok": 2,
+        "quantity:ok": 2,
+        "delivery_address:wrong": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [
+        "delivery_address: ожидали 'ул. ленина 10, бобруйск', получили 'бобруйск, ул. ленина 10' (wrong)"
+      ],
+      "silent": 0
+    },
+    {
+      "text": "3 окна 90 на 120",
+      "exact": true,
+      "error": null,
+      "seconds": 2.2,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Нужно окно",
+      "exact": true,
+      "error": null,
+      "seconds": 2.1,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Добрый день! Надо заказать 5 окон, размер 1,3 на 1,1 метра, белые, двустворчатые, поворотно-откидные. Доставка 15 декабря по адресу Могилёв, Первомайская 5",
+      "exact": false,
+      "error": null,
+      "seconds": 3.1,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:wrong": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [
+        "позиция 1, opening: ожидали 'tilt_turn', получили 'turn' (wrong)"
+      ],
+      "silent": 0
+    },
+    {
+      "text": "Хочу входную дверь 900х2000 коричневую",
+      "exact": true,
+      "error": null,
+      "seconds": 2.3,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Сколько стоит пластиковое окно и как быстро вы делаете?",
+      "exact": true,
+      "error": null,
+      "seconds": 0.8,
+      "counts": {
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    }
+  ]
+}

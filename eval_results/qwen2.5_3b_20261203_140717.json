@@ -1,0 +1,398 @@
+{
+  "model": "qwen2.5:3b",
+  "files": [
+    "cases_holdout.jsonl"
+  ],
+  "summary": {
+    "cases": 20,
+    "exact": 18,
+    "errors": 0,
+    "silent_errors": 0,
+    "avg_seconds": 2.4
+  },
+  "field_counts": {
+    "product_type:ok": 19,
+    "width_mm:ok": 19,
+    "height_mm:ok": 19,
+    "sashes:ok": 19,
+    "opening:ok": 18,
+    "color:ok": 18,
+    "quantity:ok": 19,
+    "delivery_address:ok": 20,
+    "delivery_date:ok": 20,
+    "opening:wrong": 1,
+    "color:invented": 1
+  },
+  "results": [
+    {
+      "text": "Добрый вечер, нужно окно 1400х1200 мм, двустворчатое, глухое, цвет белый",
+      "exact": true,
+      "error": null,
+      "seconds": 2.6,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Закажу 3 окна 110 на 130 см, поворотные, коричневые, доставка в Осиповичи в субботу",
+      "exact": true,
+      "error": null,
+      "seconds": 2.6,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Нужна балконная дверь 80х220 см, поворотно-откидная, белая",
+      "exact": false,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:wrong": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [
+        "позиция 1, opening: ожидали 'tilt_turn', получили 'turn' (wrong)"
+      ],
+      "silent": 0
+    },
+    {
+      "text": "окно 1500 на 1500, три створки, поворотно-откидное, золотой дуб, 2 штуки",
+      "exact": true,
+      "error": null,
+      "seconds": 2.5,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Две входные двери 1000х2100, цвет антрацит",
+      "exact": true,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "акно 1200 на 900 двухстворчатое паворотное белое",
+      "exact": true,
+      "error": null,
+      "seconds": 2.3,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Мне нужно 1 окно 1000х1200 белое поворотное и 1 балконная дверь 700х2100 белая поворотно-откидная",
+      "exact": true,
+      "error": null,
+      "seconds": 4.1,
+      "counts": {
+        "product_type:ok": 2,
+        "width_mm:ok": 2,
+        "height_mm:ok": 2,
+        "sashes:ok": 2,
+        "opening:ok": 2,
+        "color:ok": 2,
+        "quantity:ok": 2,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "пять окон 1000 на 1000 белых глухих",
+      "exact": true,
+      "error": null,
+      "seconds": 2.3,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "окно 1,5 м на 1,4 м, цвет коричневый, одностворчатое, глухое",
+      "exact": true,
+      "error": null,
+      "seconds": 2.3,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Вы делаете окна нестандартной формы, например арочные?",
+      "exact": true,
+      "error": null,
+      "seconds": 0.8,
+      "counts": {
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Здравствуйте!",
+      "exact": true,
+      "error": null,
+      "seconds": 0.7,
+      "counts": {
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Закажу окно 1000 на 1000, поворотное, белое. Доставить: Могилёв, ул. Мира 12, 20 декабря",
+      "exact": true,
+      "error": null,
+      "seconds": 3.0,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Окно 1200х1000, поворотное, цвет красный",
+      "exact": false,
+      "error": null,
+      "seconds": 2.6,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:invented": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [
+        "позиция 1, color: ожидали None, получили 'golden_oak' (invented)"
+      ],
+      "silent": 0
+    },
+    {
+      "text": "Окно метр на метр двадцать, белое, поворотно-откидное",
+      "exact": true,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Хочу 2 окна метр сорок пять на метр десять, поворотные, антрацит",
+      "exact": true,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Окно 1300×1300, белое, поворотно-откидное, 4 шт",
+      "exact": true,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Нужны два окна 1000х1000 глухие белые. Доставка на ул. Космонавтов 5",
+      "exact": true,
+      "error": null,
+      "seconds": 2.7,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "салют, мне бы окошко 1100 на 1000, с одной створкой, чтоб открывалось и откидывалось, белое",
+      "exact": true,
+      "error": null,
+      "seconds": 2.4,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Окно 1200 на 1000. Нет, лучше 1300 на 1000, белое, поворотное",
+      "exact": true,
+      "error": null,
+      "seconds": 2.3,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    },
+    {
+      "text": "Балконная дверь 900 на 2200 двустворчатая, цвет золотой дуб, поворотная",
+      "exact": true,
+      "error": null,
+      "seconds": 2.5,
+      "counts": {
+        "product_type:ok": 1,
+        "width_mm:ok": 1,
+        "height_mm:ok": 1,
+        "sashes:ok": 1,
+        "opening:ok": 1,
+        "color:ok": 1,
+        "quantity:ok": 1,
+        "delivery_address:ok": 1,
+        "delivery_date:ok": 1
+      },
+      "problems": [],
+      "silent": 0
+    }
+  ]
+}

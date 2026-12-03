@@ -1,0 +1,5 @@
+pydantic
+aiogram>=3.0
+python-dotenv
+pytest
+openai
